@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+</head>
+<body>
+    <header>
+        <h1>calculadora omg</h1>
+    </header>
+
+
+    
+        <label >
+            Ingresa un numere
+        </label>
+        <input type="number" id ="numero1" placeholder="Escribe un numero">
+         
+        <label for="">
+            Ingresa otro numero
+        </label>
+        <input type="number" id ="numero2" placeholder="Ecribe un numero">
+        <button id="btnSuma">+</button>
+         <button id="btnResta">-</button>
+          <button id="btnMulti">*</button>
+           <button id="btnDivision">/</button>
+        <script>
+        let btnSuma = document.getElementById("btnSuma");
+        let btnResta = document.getElementById("btnResta");
+        let btnMulti = document.getElementById("btnMulti");
+        let btnDivision = document.getElementById("btnDivision");
+        function suma(){
+            let numero1 = parseInt(document.getElementById("numero1").value);
+            let numero2 = parseInt(document.getElementById("numero2").value);
+            let resultado = numero1 + numero2;
+            console.log("Suma: " + resultado);
+        }
+        btnSuma.addEventListener("click", suma);
+        function resta(){
+            let numero1 = parseInt(document.getElementById("numero1").value);
+            let numero2 = parseInt(document.getElementById("numero2").value);
+            let resultado= numero1-numero2;
+            console.log("Resta: "+resultado);
+        }
+        btnResta.addEventListener("click",resta);
+        function multi(){
+            let numero1= parseInt(document.getElementById("numero1").value);
+            let numero2= parseInt(document.getElementById("numero2").value);
+        let resultado = numero1 * numero2;
+        console.log("Multiplicacion: "+resultado);
+        }
+        btnMulti.addEventListener("click",multi);
+        function div(){
+            let numero1= parseInt(document.getElementById("numero1").value);
+           let numero2= parseInt(document.getElementById("numero2").value);
+             if (numero2 === 0) {
+               console.log("No se puede dividir entre 0");
+           } else {
+               let resultado = numero1 / numero2;
+               console.log("Division: " + resultado);
+           }
+        }
+        btnDivision.addEventListener("click",div);
+    </script>
+</body>
+</html>
